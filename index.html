@@ -6,12 +6,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>IELTS Word Lab</title>
     <meta name="claude:viewport-fit-sides" content="cover">
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400..700&family=Google+Sans+Code:wght@400..600&family=Hind+Siliguri:wght@400;500;600&family=Nanum+Pen+Script&display=swap">
+    <meta name="description" content="Vocabulary practice with Bangla meanings: browse, flashcards and quizzes.">
+    <link rel="preload" href="/src/fonts/google-sans-flex-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <meta name="color-scheme" content="light dark">
+    <script>
+        /* A saved theme applies before anything is drawn, so the page never flashes the other one. */
+        var prefs = {};
+        try { prefs = JSON.parse(localStorage.getItem('ielts-word-lab-prefs')) || {}; } catch { /* no saved settings */ }
+        if (prefs.theme === 'light' || prefs.theme === 'dark') {
+            document.documentElement.dataset.theme = prefs.theme;
+            document.querySelector('meta[name="color-scheme"]').content = prefs.theme;
+        }
+    </script>
+    <!-- Linked here, not imported in main.jsx: the dev server adds imported styles late, which shows the page unstyled first. -->
+    <link rel="stylesheet" href="/src/fonts.css">
+    <link rel="stylesheet" href="/src/styles.css">
 </head>
 
 <body>
-    <div class="wrap" id="app"></div>
+    <!-- The page's headline, shown while the app loads. App.jsx replaces it. -->
+    <div class="wrap" id="app">
+        <header class="hero"><h1>Small words that build a big vocabulary.</h1></header>
+    </div>
+    <script>
+        /* Show the deck's title instead if one is being opened. */
+        {
+            const title = { '#easy': 'Academic essentials', '#gre': 'Barrons GRE words' }[location.hash];
+            if (title) {
+                const hero = document.querySelector('.hero');
+                hero.className = /^(cards|quiz)$/.test(prefs.mode) ? 'hero in-deck small' : 'hero in-deck';
+                hero.firstChild.textContent = title;
+            }
+        }
+    </script>
     <script type="module" src="/src/main.jsx"></script>
 </body>
 

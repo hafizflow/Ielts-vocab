@@ -1,7 +1,7 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { reducedMotion, useKeydown } from '../lib/hooks.js';
 import { posLabel, shuffle } from '../lib/words.js';
-import Art from './Art.jsx';
+import Art, { StorysetCredit } from './Art.jsx';
 import { Cover, Empty, Icon, Marked, SpeakButton } from './ui.jsx';
 
 let sessions = 0;
@@ -13,10 +13,12 @@ export function newSession(pool, shuffled = false) {
 }
 
 function CardFace({ word, flip }) {
+  const icon = word.ic && <Icon name={word.ic} />;
   if (!flip) {
     return (
       <>
-        {word.ic && <Icon name={word.ic} />}<span className="cw">{word.w}</span><span className="ppos">{posLabel(word.p)}</span>
+        <Art file={word.cardArt} fallback={icon} />
+        <span className="cw">{word.w}</span><span className="ppos">{posLabel(word.p)}</span>
         <span className="hint"><span className="t-touch">tap to see the meaning</span><span className="t-mouse">click or press space to see the meaning</span></span>
       </>
     );
@@ -24,13 +26,51 @@ function CardFace({ word, flip }) {
   const [, example] = word.s.find(([kind]) => kind === 'I') || word.s[0];
   return (
     <>
-      <span className="cw sm">{word.w}</span><span className="cmean"><Art file={word.art} /><span className="cbn">{word.bn}</span></span><span className="cen">{word.en}</span>
+      <span className="cw sm">{word.w}</span>
+      <span className={word.cardArt ? 'cmean illustrated' : 'cmean'}><Art file={word.art} /><span className="cbn">{word.bn}</span></span><span className="cen">{word.en}</span>
       <span className="cex"><Marked text={example} word={word.w} /></span><span className="ppos">Similar: {word.syn.join(', ')}</span>
     </>
   );
 }
 
-export default function Flashcards({ deck, setStatus, toast, active, session, setSession, onReset, onRestart, onReviewLearning }) {
+export default function Flashcards(props) {
+  const [preview, setPreview] = useState(null);
+  const [source, setSource] = useState('');
+  const filters = [['scenes/', 'Scenes only'], ['scenes/storyset/', 'Storyset']];
+  const pictures = props.deck.words.filter((word) => word.cardArt?.startsWith(source));
+  const word = pictures[preview];
+  return (
+    <>
+      <div className="qwrap picture-tools">
+        <button className="pill" aria-pressed={!!word} onClick={() => { setSource(''); setPreview(word ? null : 0); }}>
+          {word ? 'Exit preview' : `Preview ${pictures.length} illustrated cards`}
+        </button>
+        {word && filters.map(([path, label]) => (
+          <button key={path} className="pill" aria-pressed={source === path} onClick={() => {
+            setPreview(0);
+            setSource(source === path ? '' : path);
+          }}>{label}</button>
+        ))}
+      </div>
+      {word ? (
+        <div className="qwrap">
+          <div className="fchead">
+            <button className="pill" disabled={!preview} onClick={() => setPreview(preview - 1)}>Previous</button>
+            <span className="summary" aria-live="polite">{preview + 1} / {pictures.length}</span>
+            <button className="pill" disabled={preview === pictures.length - 1} onClick={() => setPreview(preview + 1)}>Next</button>
+          </div>
+          <div className="card picture-preview" key={word.key}>
+            <Cover seed={word.i * 5 + Math.floor(word.i / 8)}><CardFace word={word} flip /></Cover>
+          </div>
+          {word.art.startsWith('scenes/storyset/') ? <StorysetCredit file={word.art} /> :
+            <p className="picture-credit">Google <a href="https://googlefonts.github.io/noto-emoji-animation/">Noto Animated Emoji</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Google Noto SVGs · <a href={`${import.meta.env.BASE_URL}art/noto/LICENSE.txt`}>Apache 2.0</a></p>}
+        </div>
+      ) : <StudyCards {...props} />}
+    </>
+  );
+}
+
+function StudyCards({ deck, setStatus, toast, active, session, setSession, onReset, onRestart, onReviewLearning }) {
   const card = useRef(null);
   const drag = useRef({ from: null, dx: 0, moved: false });
   const leaving = useRef(0); // timer while a graded card flies off
@@ -128,6 +168,7 @@ export default function Flashcards({ deck, setStatus, toast, active, session, se
             <button className="btn quiet" onClick={() => flyOff(false)}><Icon name="clock" />Still learning</button>
             <button className="btn" onClick={() => flyOff(true)}><Icon name="check" />Got it</button>
           </div>
+          <StorysetCredit file={word.art} />
           <p className="swipehint">swipe left: still learning, right: got it</p>
           <p className="kb"><span><kbd>Space</kbd> flip</span><span><kbd>1</kbd> still learning</span><span><kbd>2</kbd> got it</span></p>
         </>

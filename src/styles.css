@@ -271,14 +271,14 @@ mark {
   transition: transform .6s var(--ease);
 }
 .tile:hover .cover::before { transform: scale(1.12) }
-.c0 { --c1: #38b0ff; --c2: #f4fbff; --c3: #0091ff }
-.c1 { --c1: #ff8a94; --c2: #ff5a5f; --c3: #ffd9e4 }
-.c2 { --c1: #a9c4fb; --c2: #e9f1ff; --c3: #7fa2f7 }
-.c3 { --c1: #ff6633; --c2: #ff8a4c; --c3: #f5501f }
-.c4 { --c1: #bfe0ff; --c2: #f2f9ff; --c3: #9accff }
-.c5 { --c1: #4fc79a; --c2: #d5f5e3; --c3: #1fa97a }
-.c6 { --c1: #ffc94d; --c2: #fff0c2; --c3: #ffab2e }
-.c7 { --c1: #b79cf5; --c2: #eee5ff; --c3: #8f6cf0 }
+.c0 { --c1: #8fb0c9; --c2: #b9cfde; --c3: #7899b5 }
+.c1 { --c1: #cf9f9f; --c2: #dfbcb9; --c3: #bb8789 }
+.c2 { --c1: #a3aec9; --c2: #c4cbdd; --c3: #8b98b8 }
+.c3 { --c1: #cc9c80; --c2: #dcb9a2; --c3: #b98468 }
+.c4 { --c1: #aec3cf; --c2: #cbd9e0; --c3: #96afbe }
+.c5 { --c1: #8fb5a2; --c2: #b7d0c2; --c3: #769f8b }
+.c6 { --c1: #d3b981; --c2: #e3d1a8; --c3: #c0a368 }
+.c7 { --c1: #aea0c4; --c2: #cbc1da; --c3: #9686b0 }
 
 .paper {
   position: relative;
@@ -328,8 +328,6 @@ mark {
 .samples span:nth-child(2) { opacity: .5 }
 .samples span:nth-child(3) { opacity: .2 }
 .foot { margin-top: 56px; color: var(--muted); font: 400 20px/1.3 var(--hand); text-align: center }
-.credit { margin-top: 12px; color: var(--muted); font-size: 12px; text-align: center }
-.credit a { text-decoration: underline; text-underline-offset: 2px }
 
 /* ---------- dock ---------- */
 .dock {
@@ -593,4 +591,30 @@ kbd { padding: 2px 6px; border: 1px solid var(--line); border-radius: 6px; backg
   .hero.small { padding: 20px 0 12px }
   .toolbar { padding-bottom: 20px }
   .card .cover { min-height: 230px }
+}
+
+.picture-tools { display: flex; justify-content: center; margin-bottom: 8px }
+.picture-preview { margin-top: 12px; text-align: center; cursor: default; touch-action: auto }
+.card .illustrated { flex-direction: column; gap: 6px }
+.card .paper > .art, .card .illustrated .art {
+  width: clamp(112px, 18dvh, 168px);
+  height: clamp(112px, 18dvh, 168px);
+  max-width: 100%;
+  pointer-events: none;
+}
+.card .illustrated .cbn { font-size: clamp(20px, 4vw, 24px) }
+.picture-credit { margin-top: 12px; color: var(--muted); font-size: 13px; text-align: center }
+
+.card .paper > .scene, .card .illustrated .scene, .dart .scene {
+  width: min(100%, 280px);
+  height: auto;
+  aspect-ratio: 24 / 17;
+}
+.card .illustrated:has(.scene) { width: 100% }
+.dart:has(.scene) { width: min(100%, 320px) }
+.picture-tools { gap: 6px; flex-wrap: wrap }
+.card .paper > .storyset, .card .illustrated .storyset, .dart .storyset {
+  width: min(100%, 244px);
+  aspect-ratio: 1;
+  object-fit: contain;
 }

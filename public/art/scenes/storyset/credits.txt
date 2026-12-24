@@ -1,0 +1,22 @@
+Illustrations by Storyset (Freepik), Rafiki style. Used with attribution under https://storyset.com/terms.
+Optimized WebP renders for the vocabulary app. The license for original scenes does not apply to these files.
+
+team.webp  https://storyset.com/illustration/team-work/rafiki
+assistance.webp  https://storyset.com/illustration/helping-a-partner/rafiki
+aid.webp  https://storyset.com/illustration/humanitarian-help/rafiki
+conference.webp  https://storyset.com/illustration/conference/rafiki
+contract.webp  https://storyset.com/illustration/signing-a-contract/rafiki
+select.webp  https://storyset.com/illustration/choose/rafiki
+irresolute.webp  https://storyset.com/illustration/business-decisions/rafiki
+research.webp  https://storyset.com/illustration/researchers/rafiki
+relax.webp  https://storyset.com/illustration/meditation/rafiki
+erudite.webp  https://storyset.com/illustration/knowledge/rafiki
+stress.webp  https://storyset.com/illustration/stress/rafiki
+conundrum.webp  https://storyset.com/illustration/problem-solving/rafiki
+task.webp  https://storyset.com/illustration/task/rafiki
+goal.webp  https://storyset.com/illustration/personal-goals/rafiki
+lecture.webp  https://storyset.com/illustration/presentation/rafiki
+voluntary.webp  https://storyset.com/illustration/volunteering/rafiki
+consultation.webp  https://storyset.com/illustration/consulting/rafiki
+communication.webp  https://storyset.com/illustration/people-talking/rafiki
+thesis.webp  https://storyset.com/illustration/thesis/rafiki

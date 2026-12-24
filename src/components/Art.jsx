@@ -4,7 +4,7 @@ import { reducedMotion } from '../lib/hooks.js';
 const DIR = `${import.meta.env.BASE_URL}art/`;
 
 /* These open on a blank or misleading frame, so they rest part-way through instead. */
-const REST_LATER = /^(butterfly|chart-down|chart-up|cursing-face|glowing-star|light-bulb|seedling|target|zipper-face)\./;
+const REST_LATER = /^(butterfly|chart-down|chart-up|cursing-face|glowing-star|light-bulb|rainbow|seedling|target|zipper-face)\./;
 
 /* Loads when it nears the screen, plays twice when it comes into view, then rests. Pointing at it plays it again. */
 function Animation({ file, onFail }) {
@@ -54,6 +54,12 @@ export default function Art({ file, fallback = null }) {
   const [failed, setFailed] = useState(null);
   const [fail] = useState(() => () => setFailed(true));
   if (!file || failed) return fallback;
-  if (file.endsWith('.svg')) return <img className="art wide" src={DIR + file} alt="" loading="lazy" draggable="false" onError={fail} />;
+  if (file.endsWith('.webp')) return <img className="art scene storyset" src={DIR + file} alt="" loading="lazy" decoding="async" draggable="false" onError={fail} />;
+  if (file.endsWith('.svg')) return <img className={file.startsWith('scenes/') ? 'art scene' : file.includes('/') ? 'art' : 'art wide'} src={DIR + file} alt="" loading="lazy" draggable="false" onError={fail} />;
   return <Animation file={file} onFail={fail} />;
+}
+
+export function StorysetCredit({ file }) {
+  if (!file?.startsWith('scenes/storyset/')) return null;
+  return <p className="picture-credit"><a href="https://storyset.com/">Illustration by Storyset</a></p>;
 }

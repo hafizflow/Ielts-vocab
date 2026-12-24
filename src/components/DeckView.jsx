@@ -12,7 +12,7 @@ import Quiz from './Quiz.jsx';
 import Tabs from './Tabs.jsx';
 import Today from './Today.jsx';
 import Toolbar from './Toolbar.jsx';
-import { ArtCredit, Icon, SavedNote, ThemeButton } from './ui.jsx';
+import { Icon, SavedNote, ThemeButton } from './ui.jsx';
 
 const TABS = [['browse', 'library', 'Browse'], ['cards', 'layers', 'Flashcards'], ['quiz', 'list-checks', 'Quiz']];
 
@@ -85,7 +85,7 @@ export default function DeckView({ deck, progress, days, setStatus, toast, dark,
     <>
       <ThemeButton dark={dark} onToggle={toggleTheme} />
       <header className={`hero in-deck${browsing ? '' : ' small'}`}>
-        <motion.h1 {...arrive()}>{deck.title}</motion.h1>
+        <h1>{deck.title}</h1>
         {browsing && (
           <>
             <motion.div {...arrive(0.1)}>
@@ -109,7 +109,6 @@ export default function DeckView({ deck, progress, days, setStatus, toast, dark,
         {mode === 'quiz' && <Quiz {...shared} quiz={quiz} setQuiz={setQuiz} pool={pool} />}
       </main>
       <SavedNote />
-      <ArtCredit />
 
       <nav className="dock" aria-label="Study mode">
         <a className="back" href="#" aria-label="Back to home" title="Back to home"><Icon name="arrow-left" /></a>

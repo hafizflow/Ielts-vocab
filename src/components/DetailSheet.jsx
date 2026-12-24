@@ -3,7 +3,7 @@ import { motion, useDragControls } from 'motion/react';
 import { useKeydown, useMedia } from '../lib/hooks.js';
 import { EASE } from '../lib/motion.js';
 import { STATUS, posLabel, statusOf } from '../lib/words.js';
-import Art from './Art.jsx';
+import Art, { StorysetCredit } from './Art.jsx';
 import { Icon, Marked, SpeakButton } from './ui.jsx';
 
 const KIND = { I: 'IELTS', R: 'Real life', G: 'Example' };
@@ -130,6 +130,7 @@ export default function DetailSheet({ deck, progress, setStatus, toast, detail, 
             {word.art && <div className="dart"><Art file={word.art} /></div>}
             <p className="bn">{word.bn}</p>
             <p className="en">{word.en}</p>
+            <StorysetCredit file={word.art} />
             <div className="pair">
               <section><h3>similar</h3><WordChips terms={word.syn} deck={deck} word={word} onOpen={jump} /></section>
               <section><h3>opposite</h3>{hasOpposite ? <WordChips terms={word.ant} deck={deck} word={word} onOpen={jump} /> : <p className="none">No direct opposite</p>}</section>

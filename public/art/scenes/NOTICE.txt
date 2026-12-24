@@ -1,0 +1,8 @@
+Vocabulary illustrations and dialogue, released under Apache License 2.0.
+Includes Noto Emoji artwork by Google, from @iconify-json/noto 1.2.10.
+https://github.com/googlefonts/noto-emoji
+Changes include clipping, scaling, ID renaming and composition with original SVG scenes.
+See ../noto/LICENSE.txt for the license text.
+
+The Storyset images in the storyset/ subfolder are excluded from the above license.
+See storyset/credits.txt for their source links and terms.

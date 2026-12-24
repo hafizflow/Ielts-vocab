@@ -1,0 +1,832 @@
+# Conversation and reaction: expressions, shared object, two speech bubbles.
+[easy conversation]
+interpretation|ask|happy|dove|What does/it mean?|Peace.
+response|ask|happy|two-oclock|What time?|At two.
+participation|ask|offer|soccer-ball|Who wants/to play?|Count/me in!
+positive|unsure|happy|seedling|Will it/grow?|I'm sure/it will!
+negative|ask|sad|seedling|Will it/grow?|No chance.
+criteria|ask|plain|trophy|How do/I win?|Speed and/accuracy.
+demonstrate|offer|happy|knot|Watch how/I tie it.|My turn!
+ensure|ask|happy|locked|Is it safe?|I checked/twice.
+exclude|stop|sad|soccer-ball|Everyone/but you.|Why?
+imply|plain|ask|snowflake|It's cold/in here.|Shut the/window?
+interaction|happy|happy|speech-balloon|Hi, Sam!|Hi, Jo!
+justification|ask|plain|alarm-clock|Why late?|My bus/broke down.
+reliance|sad|offer|automobile|Without you/I'm stuck.|I'll drive.
+specify|ask|happy|house|Which one?|No. 12,/Oak Road.
+approximate|ask|unsure|busts-in-silhouette|How many?|About 50.
+debate|plain|plain|school|Ban exams!|Keep exams!
+impose|stop|sad|money-bag|New fee:/$20 each.|No choice?
+prior|ask|plain|ticket|Pay when/I arrive?|Pay before/you come.
+retain|ask|happy|key|Return it?|Keep it.
+aware|ask|plain|warning|Know the/risk?|Yes, I do.
+discretion|unsure|calm|locked|A secret...|I won't/tell.
+facilitate|sad|offer|key|It's locked!|Here's/the key.
+pursue|ask|happy|trophy|Still/trying?|Until I/win!
+substitution|sad|offer|bicycle|Car's/broken.|Use this/instead.
+acknowledge|sad|plain|memo|You missed/a page.|My mistake.
+brief|ask|plain|stopwatch|Long talk?|Just 1 min.
+capable|ask|happy|package|Can you/lift it?|Easily!
+cite|ask|plain|open-book|Source?|Ali, 2020,/page 9.
+ignore|shout|ignore|mobile-phone|Hello? Sam!|...
+motivation|ask|happy|sports-medal|Why train/so hard?|To win!
+advocate|shout|happy|deciduous-tree|Save our/forest!|I agree!
+deny|ask|stop|cookie|Did you/take it?|Not me!
+guarantee|ask|offer|mobile-phone|If it/breaks?|Free repair/for a year.
+infer|plain|happy|umbrella-with-rain-drops|Wet roads.|It must/have rained.
+quotation|ask|happy|speech-balloon|Her exact/words?|“I am/ready.”
+accompany|unsure|offer|backpack|Going/alone?|I'll come/with you.
+ambiguous|plain|ask|duck|I saw her/duck.|A bird? Or/she bent?
+arbitrary|ask|plain|game-die|Why him?|I rolled/a die.
+guideline|ask|offer|memo|Any tips?|Keep it/short.
+anticipate|happy|ask|umbrella|I expect/rain.|Blue sky?
+behalf|offer|happy|envelope|I speak/for our team.|Go ahead.
+confine|stop|plain|house|Stay inside/today.|All day?
+devote|ask|happy|books|All your/free time?|To study!
+passive|offer|plain|clipboard|Any ideas?|Whatever/you say.
+colleague|happy|happy|office-building|We work/together.|Same team!
+reluctant|offer|unsure|microphone|Your turn/to sing!|I'd rather/not...
+convince|offer|happy|bar-chart|Here's/the proof.|Now I/believe you.
+encounter|shock|happy|train|You here?|What a/surprise!
+[easy reaction]
+benefit|sad|happy|bicycle|Bus: $5|Bike: free!
+affect|happy|sad|cloud-with-rain|Picnic time!|Soaked!
+consequence|laugh|sad|alarm-clock|I slept in.|Missed/my bus!
+shift|plain|happy|two-oclock|Day duty|Night duty
+reaction|plain|shock|wrapped-gift|For me?|Wow!
+resolution|unsure|happy|puzzle-piece|Stuck...|Solved!
+obtain|ask|happy|key|I need it.|Got it!
+adaptation|fear|happy|snowflake|So cold!|My new/coat helps.
+recovery|sad|happy|pill|I'm sick.|Well again!
+survive|fear|happy|water-wave|Help!|I'm safe!
+abandon|happy|sad|camping|Let's camp!|Storm! We/quit.
+tension|fear|calm|memo|Exam/results?|I passed!
+[gre conversation]
+admonish|stop|fear|warning|Watch out!/Thin ice!|I'll stay/back.
+ambivalence|happy|unsure|airplane|Excited to/go?|Yes... and/scared.
+appease|angry|offer|cookie|I'm upset!|Peace/offering?
+apprise|offer|shock|envelope|News! We/won!|I had no/idea.
+beneficent|sad|offer|bread|No lunch.|Have mine.
+capricious|ask|happy|ice-cream|Vanilla?|Yes! No!/Chocolate!
+complaisant|ask|happy|hot-beverage|More tea?|Anything/for you!
+compliant|plain|happy|clipboard|Follow the/rules.|Of course.
+conciliatory|sad|offer|handshake|We fought.|Let's make/peace.
+condone|ask|ignore|memo|He cheated!|Let it go.
+contentious|angry|sad|speech-balloon|I disagree!|Again?
+default|ask|sad|calendar|Payment/due today.|I can't/pay.
+deride|sad|laugh|artist-palette|My first/artwork.|Ha! What/a mess!
+disabuse|plain|offer|globe-showing-europe-africa|Earth is/flat.|Look, it's/round.
+disinterested|ask|calm|balance-scale|Whose side?|Neither.
+dismiss|offer|stop|light-bulb|An idea...|Forget it.
+disparage|happy|plain|trophy|I won!|Anyone/could.
+dupe|plain|happy|money-with-wings|Pay $1,/get $1M!|Deal!
+elicit|ask|happy|light-bulb|Why did/it fail?|Oh! No/power!
+euphemism|plain|calm|wilted-flower|He died.|He passed/away.
+fawning|plain|offer|crown|A raise?|You're a/genius, sir!
+flout|stop|laugh|no-smoking|No smoking!|I don't/care!
+gainsay|plain|stop|speech-balloon|It's true!|No, it/isn't!
+goad|shout|angry|running-shoe|Too slow!|I'll show/you!
+gouge|shock|plain|droplet|For water?!|$100 a cup.
+intransigence|offer|stop|handshake|Meet/halfway?|No deal!
+magnanimity|sad|offer|handshake|I lost to/you.|You played/beautifully!
+maverick|plain|happy|right-arrow|We all/go left.|I'll go/right.
+mollify|angry|offer|hot-beverage|I'm furious!|Tea? Let's/talk.
+recalcitrant|ask|stop|speech-balloon|Please/reconsider.|Never!
+officious|sad|offer|clipboard|I didn't/ask!|I'll take/charge!
+indigence|sad|offer|bread|Not a coin/for food.|Take this.
+pragmatic|ask|happy|wrench|Perfect?|No, but/it works!
+prohibitive|sad|plain|ticket|I can't/pay that!|$900!
+qualified|ask|unsure|clipboard|Full support?|Only in/part.
+reproach|sad|unsure|broken-heart|You broke/your word.|I'm sorry.
+sanction|ask|offer|check-mark-button|Plan ready.|Approved.
+satiate|offer|happy|bento-box|More food?|I'm full!
+stipulate|plain|happy|key|Only if you/pay first.|Agreed.
+veracious|ask|plain|cookie|You ate it?|Yes, I did.
+[gre reaction]
+assuage|sad|happy|pill|It hurts!|Less pain.
+exacerbate|sad|fear|thermometer|Mild fever|High fever!
+exculpate|fear|happy|balance-scale|Accused|Cleared!
+futile|plain|sad|locked|100 tries|Still stuck!
+mitigate|fear|calm|umbrella-with-rain-drops|Heavy rain!|Now I'm dry.
+perfunctory|plain|happy|memo|100 pages|Checked/in 2 sec!
+recant|plain|sad|speech-balloon|I said it.|I take/it back.
+resolve|sad|happy|person-climbing|I fell.|I won't/quit!
+# Before/after or visual comparisons: objects, short labels, optional relation.
+[easy change]
+create|artist-palette|framed-picture|Paint|New art
+derive|grapes|wine-glass|Grapes|Wine
+economic|factory|money-bag|Industry|Income
+evidence|footprints|detective|Tracks|A clue
+period|sunrise|sunset|6 am|6 pm
+acquisition|money-bag|house|Payment|New home
+category|red-apple|carrot|Fruit|Vegetable|≠
+chapter|open-book|bookmark|Book|Part 2
+complex|knot|thread|Tangled|Simple|≠
+distinction|lemon|tangerine|Sour|Sweet|≠
+final|person-running|chequered-flag|Start|Finish
+previous|one-oclock|two-oclock|Earlier|Now
+resource|deciduous-tree|wood|Trees|Timber
+correspond|key|locked|Key|Fits|↔
+illustrate|memo|framed-picture|Words|Picture
+initial|seedling|deciduous-tree|First|Later
+physical|person-lifting-weights|brain|Body|Mind|≠
+publish|memo|newspaper|Draft|In print
+register|writing-hand|clipboard|Sign up|On the list
+scheme|triangular-ruler|building-construction|Plan|Build
+adequate|battery|mobile-phone|Full charge|Enough
+dimension|straight-ruler|triangular-ruler|Length|Height|+
+emerge|egg|hatching-chick|Inside|Out!
+implementation|memo|building-construction|Plan|Action
+output|factory|package|Factory|Product
+phase|crescent-moon|full-moon|Early|Full
+subsequent|one-oclock|two-oclock|1 pm|2 pm
+summary|books|memo|300 pages|1 page
+alter|blue-book|orange-book|Blue cover|New colour
+amendment|memo|memo|Rule: 18+|Rule: 21+
+generate|sun|high-voltage|Sunlight|Power
+network|desktop-computer|laptop|Online|Online|↔
+revenue|shopping-bags|money-bag|Sales|Money in
+transition|sun|crescent-moon|Day|Night
+version|mobile-phone|mobile-phone|v1.0|v2.0
+aggregate|coin|money-bag|10 × $1|$10|=
+allocation|money-bag|school|Budget|For schools
+bond|chains|heart-hands|Strong link|Close ties|≈
+edition|closed-book|blue-book|2020|2025
+enhance|sun-behind-cloud|sun|Dim|Brighter
+interval|one-oclock|three-oclock|1 pm|3 pm
+migration|bird|palm-tree|Cold north|Warm south
+reveal|wrapped-gift|teddy-bear|Hidden|Inside!
+transformation|bug|butterfly|Before|After
+classical|classical-building|office-building|Ancient|Modern|≠
+contrary|thumbs-up|thumbs-down|Yes|No|≠
+convert|ice|droplet|Ice|Water
+decade|calendar|calendar|2010|2020
+empirical|microscope|bar-chart|Observe|Measure
+extract|honeybee|honey-pot|Hive|Honey
+foundation|brick|house|Base|Building
+grade|memo|hundred-points|Test|Score
+insert|key|locked-with-key|Key|In the lock
+release|locked|unlocked|Held|Free
+automatically|alarm-clock|light-bulb|Timer: 6|Auto on
+clarity|fog|sun|Hazy|Clear
+commodity|sheaf-of-rice|money-bag|Grain|For sale
+complement|bread|cheese-wedge|Bread|Cheese|+
+deviation|up-arrow|up-right-arrow|Route|Off course|≠
+displacement|house|tent|Home|Forced out
+exhibit|framed-picture|classical-building|Art|On display
+infrastructure|bridge-at-night|railway-track|Bridges|Railways|+
+intensity|candle|fire|Low heat|High heat
+restore|derelict-house|house|Damaged|Repaired
+uniform|police-officer|police-officer|Same dress|Same role|=
+attain|person-climbing|mountain|Climb|At the top
+coincide|two-oclock|two-oclock|Class|Game|=
+mature|seedling|deciduous-tree|Young|Fully grown
+preliminary|memo|sports-medal|Trials|Finals
+refine|pencil|fountain-pen|Rough draft|Polished
+supplementary|open-book|notebook|Textbook|Extra notes|+
+trigger|fire|bell|Smoke|Alarm!
+unify|busts-in-silhouette|handshake|Two sides|One team
+violation|no-mobile-phones|mobile-phone|Ban|In use
+assembly|brick|house|Parts|Together
+collapse|house|derelict-house|Standing|Fell down
+compile|page-facing-up|books|Notes|Collection
+enormous|mouse|elephant|Tiny|Huge
+ongoing|construction|building-construction|Started|Still working
+undergo|person|stethoscope|Patient|Check-up
+consequently|cloud-with-rain|umbrella-with-rain-drops|It rained|We took one
+[gre change]
+abate|cloud-with-lightning-and-rain|sun-behind-rain-cloud|Storm|Light rain
+abeyance|building-construction|pause-button|Work|On hold
+ameliorate|derelict-house|house-with-garden|Run-down|Improved
+anachronism|castle|mobile-phone|Year 1200|A phone?!|+
+attenuate|loudspeaker|speaker-low-volume|Loud|Faint
+burnish|coin|sparkles|Polish|Shine
+derivative|framed-picture|framed-picture|Original|Copy|=
+desiccate|sunflower|wilted-flower|Fresh|Dried out
+digression|open-book|soccer-ball|Book talk|Off topic
+embellish|dress|ribbon|Plain|Add a bow|+
+emulate|person-running|person-running|My hero|I copy|≈
+empirical|microscope|memo|Experiment|Results
+exigency|fire|fire-engine|Fire!|Act now!
+fallacious|abacus|cross-mark|2 + 2 = 5|Wrong
+immutable|locked|locked|Then|Always|=
+impair|bicycle|broken-chain|Working|Damaged
+inchoate|chestnut|seedling|Seed|Just begun
+itinerary|airplane|train|Day 1: fly|Day 2: rail
+latent|chestnut|deciduous-tree|Seed|Future tree
+lucid|fog|sun|Confusing|Clear
+obviate|e-mail|envelope|Email|No postage
+perennial|evergreen-tree|evergreen-tree|Year 1|Year 10|=
+precursor|telephone|mobile-phone|Earlier|Later
+rescind|memo|cross-mark|Order|Cancelled
+salubrious|factory|national-park|Smog|Clean air
+saturate|cloud-with-rain|sponge|Heavy rain|Soaked
+substantiate|speech-balloon|bar-chart|Claim|Evidence
+supersede|telephone|mobile-phone|Old model|Replaced
+transgression|no-bicycles|bicycle|Forbidden|Riding here
+[easy conversation]
+function|ask|offer|thermometer|What does/it do?|Measures/heat.
+principle|ask|plain|balance-scale|Your rule?|Always/be fair.
+theory|ask|plain|red-apple|Why fall?|Gravity/pulls it.
+appropriate|ask|happy|umbrella-with-rain-drops|Right for/rain?|Perfect!
+conduct|ask|offer|clipboard|Who ran/the survey?|I did.
+feature|ask|happy|mobile-phone|What's/new?|Two cameras!
+perceive|ask|plain|ear|Hear that?|Footsteps!
+convention|ask|happy|handshake|How do we/greet here?|Shake hands.
+philosophy|ask|unsure|thought-balloon|What is/truth?|Can we/know it?
+validity|ask|sad|ticket|Can I/use this?|It expired.
+attribute|ask|happy|elephant|What stands/out?|Its size!
+promote|shout|happy|bicycle|Bike to/work!|I'll try!
+clause|ask|plain|memo|Where does/it say so?|Part 4(b).
+liberal|ask|happy|light-bulb|New ideas?|Let's try/them!
+symbolic|ask|happy|dove|A dove?|It stands/for peace.
+flexibility|ask|happy|calendar|Change the/date?|Any day/works!
+inhibition|ask|unsure|microphone|Speak up?|Too shy...
+presumption|plain|ask|house|She's home.|Did you/check?
+rational|ask|plain|bar-chart|Why this/choice?|Lowest/cost.
+scope|ask|plain|world-map|Study area?|All of/Asia.
+utility|ask|offer|flashlight|Why bring/it?|To see/in the dark.
+definite|ask|plain|calendar|Is it set?|Yes. Friday.
+topic|ask|happy|books|What's it/about?|Ocean life.
+conformity|ask|plain|necktie|Why a tie?|Everyone/wears one.
+crucial|ask|plain|key|Can we go/without it?|No key,/no entry.
+exploitation|sad|plain|coin|12 hours/of work!|Here's $1.
+induce|offer|happy|wrapped-gift|Free gift/if you join!|I'll join!
+prospect|ask|happy|briefcase|A new job?|Maybe soon!
+theme|ask|happy|open-book|Main idea?|Friendship.
+ethical|ask|plain|money-bag|Keep what/we found?|Return it.
+found|ask|happy|school|Who started/this school?|I did.
+protocol|ask|plain|identification-card|Entry rules?|Show ID,/then sign.
+qualitative|ask|happy|red-apple|How does/it taste?|Sweet and/crisp!
+restraint|offer|calm|cookie|Another?|Tempting,/but no.
+scenario|ask|plain|cloud-with-rain|What if/it rains?|We stay in.
+integrity|offer|stop|money-bag|Cash for/your vote?|Not for/sale!
+invoke|stop|plain|scroll|No speech!|I have a/legal right.
+odd|shock|happy|umbrella|Indoors?!|Why not?
+pose|fear|plain|warning|Is it safe?|Ice creates/a risk.
+so-called|unsure|angry|coin|“Free” trip?|They want/$50!
+[easy reaction]
+occur|plain|shock|collision|Quiet road|A crash!
+outcome|unsure|happy|trophy|I trained.|I won!
+enable|sad|happy|key|Locked out|Now I/can enter!
+exposure|laugh|sad|sun|Hours in/sun|Sunburn!
+logic|plain|happy|cloud-with-rain|Rain means/wet roads.|It rained./Roads wet.
+despite|sad|happy|person-running|Heavy rain|I ran/anyway!
+nevertheless|sad|happy|trophy|I fell.|Still won!
+contemporary|plain|happy|mobile-phone|Old ways|Today's/tech
+eventually|unsure|happy|chequered-flag|After many/tries...|I finished!
+inevitably|plain|sad|ice|Left in/sun|Had to/melt.
+thereby|plain|happy|bicycle|I cycled.|Saved on/bus fares!
+conceive|unsure|happy|light-bulb|What if...|An idea!
+because|plain|sad|alarm-clock|I overslept.|That's why/I'm late.
+[gre conversation]
+autonomous|ask|happy|ballot-box-with-ballot|Who governs/you?|We do.
+platitude|plain|ignore|speech-balloon|Time flies.|Heard it/100 times.
+bombastic|shout|unsure|crown|Behold/my glory!|It's a hat.
+cogent|offer|happy|bar-chart|The figures/prove it.|I'm sold!
+decorum|plain|calm|classical-building|In court?|Stand for/the judge.
+denigrate|angry|sad|trophy|No talent/at all!|I worked/hard.
+effrontery|angry|laugh|money-bag|You owe me!|Lend me/more?
+esoteric|unsure|plain|books|Who gets/this?|Only a few/experts.
+eulogy|sad|calm|candle|We miss/her.|She gave/so much.
+facetious|sad|laugh|cloud-with-rain|Flooded/again.|Free pool!
+facilitate|sad|offer|ladder|Can't reach!|Use this.
+forestall|ask|plain|umbrella|Why pack/it now?|To avoid/getting wet.
+implacable|offer|angry|broken-heart|I'm sorry.|I'll never/forgive you!
+ingenuous|offer|happy|handshake|Trust me?|Of course!
+insinuate|plain|ask|cookie|Only you/were here...|You think/I took it?
+malingerer|laugh|ask|thermometer|I faked it!|To skip/work?
+obsequious|plain|offer|crown|My shoes!|At once,/master!
+pedantic|plain|stop|stopwatch|An hour.|Actually,/59 min 58 s.
+presumptuous|happy|angry|house|I'll stay/a month!|Who asked/you?
+probity|offer|stop|money-bag|A bribe?|Never.
+problematic|ask|unsure|bridge-at-night|Will it hold?|We can't/be sure.
+propensity|ask|happy|alarm-clock|Late again?|I tend to/oversleep.
+refute|plain|offer|black-cat|All cats/are white.|Here's a/black one.
+repudiate|offer|stop|memo|Your words?|I never/said that!
+subpoena|offer|shock|scroll|Court order!|I must/testify?
+supposition|ask|unsure|cloud|Rain soon?|Just a/guess.
+viable|ask|happy|money-bag|Can it work?|Yes, within/budget.
+warranted|ask|plain|fire|Why panic?|Real fire!
+[gre reaction]
+belie|laugh|sad|broken-heart|My smile|My true/feelings
+efficacy|sad|happy|pill|Pain: 9/10|Pain: 0/10
+enhance|plain|happy|light-bulb|Too dark|Much better!
+insensible|shock|calm|dizzy|Dizzy...|Passed out.
+inured|angry|calm|loudspeaker|Too loud!|Used to it.
+precipitate|happy|sad|memo|Signed it!|Didn't/read it.
+relegate|happy|sad|sports-medal|Top league|Lower league
+[easy change]
+established|school|school|Since 1900|Still here
+factor|sun|seedling|Sunlight|Helps grow
+sector|tractor|factory|Farming|Industry|+
+variable|thermometer|thermometer|10°C|24°C
+range|mouse|elephant|Smallest|Largest|↔
+site|round-pushpin|building-construction|Here|New school
+code|red-circle|stop-sign|Red|Stop|=
+integration|puzzle-piece|handshake|Two teams|One team
+status|hourglass-not-done|check-mark-button|Pending|Done
+marginal|coin|coin|$100|$101
+accurate|bullseye|check-mark-button|Aim: 10|Hit: 10|=
+trace|paw-prints|dog|Small clue|Who came?
+intervention|fire|fire-engine|Danger|Help arrives
+mode|bicycle|train|By bike|By rail|↔
+phenomenon|sun-behind-rain-cloud|rainbow|Sun + rain|Rainbow
+simulation|airplane|joystick|Real flight|Practice|≈
+dramatic|chart-increasing|money-bag|$1|$1,000!
+minimise|wastebasket|recycling-symbol|10 bags|Just one
+offset|money-with-wings|money-bag|Loss: $50|Gain: $50|+
+reinforce|brick|shield|Wall|Stronger
+termination|memo|stop-sign|Contract|Ended
+manual|hand-with-fingers-splayed|sewing-needle|By hand|Sewing
+medium|radio|television|Sound|Video|+
+revolution|horse|automobile|Old travel|New era
+suspend|soccer-ball|pause-button|Match|On hold
+[gre change]
+adulterate|glass-of-milk|droplet|Pure milk|Water added|+
+aesthetic|artist-palette|framed-picture|Art|Beauty
+bolster|person-lifting-weights|flexed-biceps|Exercise|Strength
+deterrent|locked|stop-sign|Strong lock|Thief stops
+disparate|snowflake|fire|Ice|Fire|≠
+engender|seedling|deciduous-tree|Seed|New life
+indeterminate|calendar|red-question-mark|Date|Not set
+inert|rock|rock|At rest|No motion|=
+innocuous|lady-beetle|check-mark-button|Tiny bug|Harmless
+malleable|hammer|spoon|Beat metal|New shape
+occlude|door|locked|Entrance|Blocked
+pathological|microscope|microbe|Lab test|Disease
+secrete|chipmunk|chestnut|Squirrel|Hides nuts
+[easy board]
+area|area|3 × 3 squares
+consistent|same|Same score every day
+distribution|shared|Two coins each
+formula|formula|Area of a rectangle
+major|few|One big jump
+section|section|Part 2 of 3
+item|one|One in a group
+primary|biggest|Main expense
+considerable|most|16 out of 20
+core|middle|At the centre
+dominant|biggest|Largest share
+emphasis|oneline|This line matters
+internal|inside|Inside the box
+external|outside|Outside the box
+series|chronology|One after another
+fundamental|base|Supports everything
+stability|balance|Perfectly balanced
+diversity|many|Many kinds together
+incidence|one|1 new case in 20
+underlie|base|The hidden support
+comprehensive|all|Every case covered
+finite|chronology|Stops at four
+solely|sole|Only one
+paragraph|paragraph|One block of text
+predominantly|most|Mostly blue
+via|route|A to C through B
+virtually|near|Almost all
+minimal|fraction|Very little
+rigid|rigid|No bending
+conclusion paragraph|final|Sum up at the end
+topic sentence|first|Main idea comes first
+[gre board]
+aberrant|odd|One breaks the pattern
+aggregate|joined|Gather together
+amalgamate|blend|Two paints, one colour
+buttress|brace|Side supports
+dichotomy|divide|Two opposing groups
+discrete|apart|Separate units
+implode|converge|Collapse inward
+permeable|pores|Water passes through
+pervasive|all|Present everywhere
+preamble|initial|Opening statement
+precarious|risk|About to fall
+rarefied|gas|Few gas particles
+tangential|tangent|Touches at one point
+tenuous|thin|A thin connection
+[easy conversation]
+source|ask|offer|newspaper|Where did/you hear it?|Today's/news.
+administration|ask|plain|school|Who runs/the school?|The head/and staff.
+aspect|ask|plain|house|Which part/of the plan?|The cost.
+cultural|ask|happy|performing-arts|A local/tradition?|Our festival!
+normal|ask|happy|thermometer|37°C?|As expected.
+circumstance|sad|plain|snowflake|Why close/the school?|Deep snow.
+technique|ask|offer|tennis|How do I/serve?|Flick your/wrist.
+domestic|ask|plain|airplane|Leaving/the UK?|No. Leeds/to London.
+implication|ask|sad|factory|If it/shuts down?|Jobs may/go.
+parameter|ask|plain|money-bag|Budget/limit?|Up to $500.
+orientation|ask|offer|school|I'm new.|Let me/show you!
+abstract|ask|plain|heart-suit|Can I hold/love?|You can/feel it.
+domain|ask|happy|microscope|Your field?|Biology.
+index|ask|offer|open-book|Find “rain”?|R: page 32.
+denote|ask|plain|red-circle|Red light?|It means/stop.
+manipulation|plain|unsure|broken-heart|If you care,/you'll pay.|I feel/guilty...
+subordinate|ask|plain|office-building|Who do you/report to?|My manager.
+depression|sad|offer|blue-heart|Weeks of/deep sadness.|I'm here/for you.
+likewise|happy|happy|bicycle|I cycle/to work.|I do too!
+panel|ask|plain|microphone|Who will/judge?|Five experts.
+for example|ask|happy|lemon|Citrus/fruit?|A lemon!
+furthermore|happy|happy|bicycle|It's cheap.|And clean!
+[easy reaction]
+hence|plain|happy|sun|Sunny sky|So we/went out.
+however|happy|sad|tent|We planned/to camp.|But it/rained.
+notwithstanding|fear|happy|person-climbing|Strong wind|Still made/it up!
+somewhat|sad|plain|thermometer|Cold|A bit/warmer
+[easy change]
+element|brick|house|One brick|A house
+corporate|office-building|busts-in-silhouette|Company|Staff
+evolution|telephone|mobile-phone|1876|Today
+incorporate|carrot|pot-of-food|Add carrots|To the soup
+precede|sunrise|sunset|Dawn|Dusk
+appendix|closed-book|bar-chart|End of book|Extra data
+analogous|brain|desktop-computer|Brain|Computer|≈
+distort|globe-showing-europe-africa|world-map|Round|Stretched
+format|memo|bar-chart|Text|Chart|↔
+[gre conversation]
+appropriate|angry|plain|money-bag|Our funds!|Mine now.
+artless|ask|happy|cookie|Who ate it?|Me! I had/three.
+chicanery|happy|angry|joker|I win!|A hidden/card!
+foment|shout|angry|speech-balloon|They lied!/Fight back!|I'm furious!
+harangue|shout|sad|megaphone|You must/listen!|It's been/an hour!
+iconoclastic|plain|stop|scroll|Our oldest/rule.|Scrap it!
+inconsequential|sad|calm|coin|Lost 1¢.|It won't/matter.
+insularity|offer|stop|world-map|Ideas from/abroad?|Only ours/count!
+intractable|ask|stop|school|Follow the/rules?|I refuse!
+perfidious|angry|plain|envelope|You swore/secrecy!|I told/them.
+propitiate|angry|offer|wrapped-gift|I'm furious!|A gift, to/make peace?
+propriety|ask|plain|mobile-phone|At a funeral?|Phone off.
+sage|ask|calm|open-book|Why ask/her?|Years of/wisdom.
+tractable|plain|happy|clipboard|Change the/plan?|Of course!
+truculence|angry|fear|boxing-glove|Want a/fight?|Easy now!
+[gre change]
+compendium|books|notebook|Many texts|One digest
+delineate|mountain|pencil|Landscape|Sketch it
+plasticity|brown-circle|amphora|Soft clay|New shape
+[easy board]
+framework|frame|A supporting structure
+erosion|cliff|Waves wear cliffs away
+first|firstChoice|Start here
+secondly|secondChoice|Point two
+In conclusion|final|To sum up…
+widespread|spread|Across the region
+thesis statement|first|Main claim of the essay
+overall|all|All results together
+prime|biggest|Top priority
+[gre board]
+strut|walk|Chin up, chest out
+strut#2|strut|A bar holds it up
+levee|barrier|Floodwater held back
+shard|shard|A broken piece
+diffuse|spread|Gas spreads out
+desultory|drift|No clear direction
+profound|deep|Far below the surface
+dissolution|mix|Breaking apart
+commensurate|ratio|Pay matches hours
+whimsical|whim|A flying fish!
+coda|final|A closing passage
+[easy conversation]
+technical|ask|offer|wrench|How fast?|3,000 rpm.
+apparent|ask|plain|sun|Is it day?|Look up!
+entity|ask|plain|office-building|Same firm?|Separate/companies.
+ministry|ask|plain|school|Who sets/school rules?|Education/department.
+comprise|ask|plain|busts-in-silhouette|Your team?|3 writers,/2 artists.
+[gre conversation]
+anarchy|fear|shock|fight-cloud|Who's in/charge?|No one!
+discredit|sad|plain|newspaper|No one/trusts me.|The report/was false.
+divest|sad|plain|crown|My powers?|Taken away.
+mundane|ask|plain|broom|Plans today?|Chores,/as usual.
+paragon|ask|happy|trophy|Who sets/the standard?|She's our/model!
+specious|happy|unsure|memo|Looks right!|Check that/false premise.
+[easy board]
+region|north|One part of a country
+subsidiary|group|Owned by a parent
+federal|states|Power is shared
+sex|form|A field on a form
+civil|community|Citizens vote
+[easy conversation]
+style|ask|happy|necktie|How do you/dress?|Simple and/smart.
+differentiation|ask|offer|books|Same lesson?|Two levels/of tasks.
+dynamic|ask|offer|light-bulb|More plans?|Let's start/three clubs!
+ideology|ask|plain|balance-scale|Your party's/belief?|Equality/for all.
+paradigm|ask|offer|house|Which model/do we copy?|This design.
+radical|shock|happy|office-building|No office/at all?|All remote!
+albeit|ask|happy|clapper-board|Good film?|Yes, but/a bit long.
+whereby|ask|offer|receipt|How do we/share costs?|Split every/bill in two.
+[gre board]
+oscillate|pendulum|Back and forth
+abscond|hide|Flee with the cash
+coagulate|clot|A clot forms
+catalyst|catalyst|A faster reaction
+welter|tangle|A jumble of papers
+eclectic|blendStyles|A mix of styles
+elegy|memorial|A poem for the dead
+dirge|lament|A funeral lament
+[gre change]
+distill|books|notebook|10 years|Key ideas
+[gre conversation]
+endemic|ask|plain|mosquito|Common/here?|Every year/in this area.
+felicitous|offer|happy|speech-balloon|Was that OK?|Just the/right words!
+opprobrium|angry|sad|factory|Shame on/you!|The whole/town boos.
+reprobate|angry|laugh|game-die|You gambled/our home!|I'd do it/again!
+
+[easy storyset]
+team
+assistance
+aid
+conference
+contract
+select
+research
+relax
+stress
+task
+goal
+lecture
+voluntary
+consultation
+communication
+thesis
+[gre storyset]
+irresolute
+erudite
+conundrum
+[easy board]
+estimate|range|Between 20 and 30
+specific|exactChoice|Only house 12
+survey|survey|Ask many people
+transfer|transfer|Send from A to B
+proportion|ratioShare|A share of the whole
+portion|portion|One serving
+principal|votes|The leading choice
+predict|forecast|What happens next?
+decline|gentle|A gradual fall
+innovation|newIdea|A new way to light up
+objective|targetTime|Our study aim
+precise|exact|Exact to the second
+visible|hidden|Now we can see it
+vision|vision|Can you read the letters?
+route|direction|The way to school
+straightforward|samePath|No turns or detours
+concurrent|parallelTime|Both run from 2 to 3
+mediation|triangle|A third person helps
+[gre board]
+plummet|crash|A sudden steep fall
+proliferate|growth|Numbers double daily
+impede|blocks|An obstacle slows you
+flag|drop|Strength fades
+[easy steps]
+procedure|open-hands|soap|droplet|Wet hands|Soap|Rinse|Follow these steps
+process|seedling|sheaf-of-rice|bread|Grow|Harvest|Bake|From field to loaf
+export|factory|ship|world-map|Goods|Ship|Abroad|Sell to another country
+method|books|memo|check-mark-button|Read|Recall|Check|How I study
+analysis|clipboard|bar-chart|magnifying-glass-tilted-left|Collect|Compare|Explain|Study the results
+project|triangular-ruler|construction|school|Plan|Build|Open|A new school
+impact|factory|fog|face-with-medical-mask|Smoke|Smog|Illness|How pollution affects us
+transmission|microphone|satellite-antenna|radio|Voice|Signal|Radio|Sending sound
+deduction|money-bag|money-with-wings|dollar-banknote|$100|−$20|$80|Tax taken from pay
+contribution|coin|coin|money-bag|Your $5|My $5|$10|We each give a share
+initiative|litter-in-bin-sign|broom|sparkles|Mess|I act|Clean|No one asked me
+revision|memo|pencil|check-mark-button|Draft|Edit|Final|Correct the first draft
+remove|file-folder|wastebasket|open-file-folder|File|Delete|Gone|Take a file away
+submit|writing-hand|outbox-tray|teacher|Write|Send|Review|Hand in an essay
+income|briefcase|calendar|dollar-banknote|Work|Month|Pay|Earnings each month
+generation|older-person|person|child|Gran|Parent|Child|Three age groups
+hierarchical|crown|office-worker|student|Head|Staff|Trainee|From highest to lowest
+accumulation|coin|money-bag|bank|Day 1|Year 1|Year 10|Savings build up
+coherence|red-question-mark|bar-chart|light-bulb|Question|Evidence|Answer|Ideas fit together
+ultimately|seedling|deciduous-tree|red-apple|Plant|Wait|Fruit|The end result
+successive|one-oclock|two-oclock|three-oclock|1 pm|2 pm|3 pm|One hour after another
+monitor|thermometer|thermometer|thermometer|36°C|37°C|38°C|Repeated checks
+regulation|red-circle|stop-sign|police-officer|Red light|Stop|Enforced|An official rule
+instruction|key|door|person-walking|Unlock|Open|Enter|What to do in order
+coordination|alarm-clock|train|bus|8:00|8:10|8:15|Timetables fit together
+exceed|stop-sign|automobile|warning|Limit 50|At 75|Fine|Over the speed limit
+[gre steps]
+subside|water-wave|droplet|sun|Flood|Recedes|Dry|Water falls back
+disseminate|newspaper|mobile-phone|busts-in-silhouette|News|Share|Many|Spread information
+[easy example]
+constitutional|scroll|Basic rights|Protected by law|blue
+legislation|classical-building|New law|Parliament votes|blue
+definition|open-book|A cub|A young animal|green
+financial|bar-chart|Monthly budget|Income and expenses|green
+fund|money-bag|School savings|Set aside for books|blue
+fee|ticket|Entry costs $5|Pay to enter|red
+occupational|construction-worker|On the job|Hard hats protect staff|blue
+compound|droplet|Water: H₂O|Hydrogen + oxygen|blue
+community|houses|Our neighbours|People living nearby|green
+estate|house-with-garden|Land and house|Property for sale|blue
+instance|lemon|A citrus fruit|One example|blue
+journal|notebook|My diary|A daily record|green
+temporary|tent|Just two nights|Until we move home|blue
+statistics|bar-chart|8 out of 10|80% passed the exam|green
+technology|satellite|GPS|Science put to use|blue
+attention|eyes|Look here!|Notice the detail|blue
+concept|light-bulb|An idea|A solar-powered car|blue
+notion|thought-balloon|What if…|We lived on Mars?|blue
+input|keyboard|Type “hello”|Data going in|blue
+duration|stopwatch|9 am to 11 am|Two hours long|blue
+neutral|balance-scale|No side chosen|Neither for nor against|blue
+visual|framed-picture|Show me|Pictures help me learn|green
+mental|brain|7 × 8 = 56|Solved in my head|blue
+psychology|brain|Why do we fear?|Study of the mind|blue
+intelligence|puzzle-piece|Solve a puzzle|Learn and reason|green
+document|page-facing-up|Birth certificate|An official record|blue
+author|books|Written by Ali|Ali wrote the book|green
+draft|memo|First version|Still needs edits|blue
+assessment|clipboard|Reading: 8/10|A measure of skill|blue
+insight|light-bulb|Now I see why!|A deeper understanding|green
+professional|health-worker|Trained doctor|A skilled career|blue
+overseas|airplane|Dhaka to London|Across borders|blue
+nuclear|atom-symbol|Energy|From an atom’s centre|blue
+gender|busts-in-silhouette|Identity|How we identify|blue
+ethnic|family|Shared roots|Ancestry and culture|blue
+license|identification-card|Driving permit|Official permission|blue
+welfare|house-with-garden|Safe and well|Health and happiness|green
+incentive|wrapped-gift|Finish to win|A reward for effort|blue
+[gre example]
+log|notebook|Day 3 at sea|A voyage record|blue
+neophyte|person-surfing|First lesson|A beginner at surfing|blue
+fledgling|hatching-chick|A young bird|New and inexperienced|green
+indolent|sloth|Work can wait|Avoiding effort|blue
+soporific|sleeping-face|A dull lecture|It puts me to sleep|blue
+torpor|sloth|Barely moving|Deep sluggishness|blue
+onerous|package|Heavy load|Too much to carry|red
+stint|coin|Only $1 a day|Spend very little|green
+stigma|label|Unfair label|Shamed by others|red
+proscribe|prohibited|Banned by law|No sales allowed|red
+garrulous|speaking-head|On and on…|An hour of chatter|blue
+venerate|person-bowing|Honour elders|Deep respect|blue
+volatile|bomb|May explode|Unstable and risky|red
+caustic|test-tube|Strong acid|Can burn skin|red
+approbation|thumbs-up|Well done!|A sign of approval|green
+pungent|garlic|Sharp smell|It stings my nose|red
+[easy comparison]
+perspective|glass-of-milk|glass-of-milk|Half full|Half empty|Two ways to see it
+alternative|bus|bicycle|Bus cancelled|Bike instead|Another choice
+constant|thermometer|thermometer|9 am: 20°C|5 pm: 20°C|No change
+option|hot-beverage|teacup-without-handle|Coffee|Tea|Choose either drink
+whereas|sun|snowflake|I love heat|I like cold|A contrast
+discrimination|woman-office-worker|man-office-worker|$40|$60|Same job, unequal pay
+bias|trophy|bust-in-silhouette|Best player|Judge's son|His son wins unfairly
+implicit|snowflake|window|“It’s cold”|Shut it?|A hint, not a request
+contradiction|calendar|calendar|“Never”|“Yesterday”|Both cannot be true
+incompatible|key|locked|Wrong key|Still locked|These do not fit
+mutual|heart-hands|heart-hands|I trust you|You trust me|It goes both ways
+moreover|bicycle|leaf-fluttering-in-wind|Cheap|Also clean|Another reason to cycle
+sufficient|bread|busts-in-silhouette|4 slices|4 guests|One each is enough
+similar|green-apple|red-apple|Green|Red|Both apples
+contrast|sun|crescent-moon|Bright|Dark|A clear difference
+capacity|bus|busts-in-silhouette|40 seats|40 riders|Full bus
+norm|school|necktie|Most pupils|Wear a tie|What is usual here
+inherent|fire|thermometer|Fire|Heat|Part of its nature
+conversely|cityscape|houses|City lovers|Village fans|The opposite preference
+cooperative|person-lifting-weights|handshake|Hard alone|Easier as two|Willing to work together
+bulk|package|delivery-truck|1 box|99 boxes|Most of the shipment
+forthcoming|calendar|ticket|Today|In 7 days|Coming soon
+[gre comparison]
+extrapolation|chart-increasing|red-question-mark|1, 2, 3, 4|5 next?|Project the pattern
+ambiguous|bat|baseball|An animal?|Sports gear?|“Bring a bat” has two senses
+ephemeral|bubbles|collision|A bubble|Pop!|Gone in seconds
+frugality|sewing-needle|shopping-bags|Repair: $2|New: $60|Mend it to save money
+incongruity|snowflake|bikini|Snowstorm|Swimwear|They do not go together
+discrepancy|receipt|dollar-banknote|Bill: $40|Paid: $60|The totals disagree
+plethora|shopping-cart|shopping-bags|Need 1|Bought 20|Far too many
+verbose|memo|speech-balloon|100 words|10 needed|Too many words
+vacillate|left-arrow|right-arrow|Left? Right?|Left again?|Keeps changing sides
+quibble|memo|magnifying-glass-tilted-left|30 pages|One comma|A tiny objection
+pristine|national-park|factory|Untouched|Developed|Nature before building
+paucity|busts-in-silhouette|bread|20 people|One loaf|Far too little
+tacit|handshake|face-without-mouth|Agreed|No words|Understood in silence
+discordant|thumbs-up|thumbs-down|Yes|No|Conflicting views
+dissonance|dove|boxing-glove|“I want peace”|Starts fights|Words clash with acts
+analogous|anatomical-heart|fuel-pump|Heart|Pump|Both move fluid
+impervious|shield|droplet|Sealed coat|Dry inside|Nothing gets through
+prodigal|money-bag|money-with-wings|A fortune|All wasted|Careless spending
+[easy counter]
+assume|plain|key|She must/have one.|No one checked
+authority|plain|memo|Only I can/sign this.|Power to decide
+available|offer|chair|Take a seat!|Free to use
+issue|sad|factory|How can we/cut smog?|A problem to solve
+involved|offer|building-construction|I helped/build it!|Part of the project
+policy|plain|mobile-phone|No phones/in class.|A school rule
+role|happy|crown|I play/the king!|My part in the play
+strategy|plain|chess-pawn|Control/the centre.|A plan to win
+resident|happy|house|I live here.|My home since 2010
+constraint|sad|money-bag|Only $20/left.|A limit on spending
+commitment|plain|calendar|I'll be here/every day.|A firm promise
+assurance|calm|ring-buoy|You'll be/safe.|Words of comfort
+consent|happy|memo|Yes, I agree.|Permission given
+approach|offer|books|Let's learn/by doing.|A way to teach
+evaluation|unsure|memo|Very clear,/but too long.|Judging the quality
+annual|happy|birthday-cake|Every July!|Once a year
+compensation|offer|money-bag|For your/lost bag.|Payment for a loss
+traditional|happy|pot-of-food|Grandma's/recipe.|Passed down for years
+explicit|plain|calendar|Monday,/9 am sharp.|Exactly stated
+require|stop|identification-card|No ID,/no entry.|You must have it
+reject|stop|memo|No, sorry.|Application refused
+restrict|stop|ticket|Two each,/no more.|Limit per person
+priority|offer|ambulance|Let them/go first!|Most urgent need
+grant|offer|key|You may/enter.|Permission given
+regime|plain|ballot-box-with-ballot|Our rulers/changed.|A new government
+conclusion|unsure|footprints|No tracks,/so no visitor.|A judgement from clues
+context|ask|water-wave|“Bank” by/a river?|Nearby words give clues
+inclination|happy|books|I'd rather/read.|A preference
+potential|happy|seedling|A future/tree!|What it could become
+obvious|happy|sun|Of course/it's day!|Easy to see
+undertake|offer|clipboard|I'll do it.|Accepting a task
+attitude|happy|person-climbing|I can try!|A positive outlook
+expert|happy|wrench|20 years/repairing cars.|Highly skilled
+relevant|offer|ticket|Proof that/I flew.|Fits the question
+assign|offer|clipboard|You write/the report.|Give someone a job
+hypothesis|unsure|seedling|More rain,/more growth?|An idea to test
+concentration|calm|open-book|No distractions.|One task, full focus
+levy|plain|automobile|$5 per car.|Tax imposed by law
+persistent|happy|trophy|I'll try/again!|After five losses
+commission|offer|artist-palette|Paint my/portrait?|A paid request
+[gre counter]
+abstemious|calm|shortcake|Just one/bite.|Little food by choice
+aver|plain|speech-balloon|I swear/it's true.|A confident statement
+austere|stop|school|No fun./No breaks.|Strict and stern
+assiduous|plain|books|Every day,/no excuses.|Diligent study
+antipathy|angry|broccoli|I hate it!|Strong dislike
+alacrity|happy|stopwatch|Right away!|Eager and quick
+ascetic|calm|bread|No luxuries.|A life of self-denial
+audacious|happy|parachute|I'll jump!|A daring choice
+banal|ignore|speech-balloon|Heard it/100 times.|Nothing original
+castigation|angry|memo|Disgraceful/work!|Severe criticism
+contrite|sad|broken-heart|I'm sorry/I hurt you.|Genuine regret
+boorish|angry|speech-balloon|Shut up!|Rude behaviour
+connoisseur|plain|framed-picture|An original!/See the lines.|A trained eye for art
+contention|plain|house|I claim/it's mine.|A claim to prove
+diffidence|unsure|microphone|What if/I fail?|Too shy to speak
+discerning|plain|gem-stone|A tiny flaw/here.|Notices fine details
+disingenuous|plain|cookie|Who ate it?|He knows it was him
+dogmatic|stop|books|Only my/view is true.|No room for doubt
+equivocate|unsure|speech-balloon|Yes... well,/maybe.|Avoiding a clear reply
+fervor|shout|soccer-ball|My team/forever!|Intense enthusiasm
+gregarious|happy|busts-in-silhouette|More guests!|Loves company
+gullible|happy|money-with-wings|Free money?/I believe it!|Easily fooled
+hyperbole|shout|hourglass-done|A century/of waiting!|Actually ten minutes
+idolatry|shout|microphone|He's a god!|Worshipping a star
+insipid|sad|pot-of-food|No taste!|Bland soup
+laconic|plain|speech-balloon|Fine.|A one-word reply
+loquacious|happy|speech-balloon|One more/story!|Loves to talk
+meticulous|plain|magnifying-glass-tilted-left|Line by line.|Checks every detail
+misanthrope|angry|busts-in-silhouette|I hate/people!|Rejects human company
+obdurate|stop|handshake|Never!|Refuses to change
+ostentatious|shout|gem-stone|See my/new jewels!|Showing off wealth
+partisan|plain|trophy|My team,/right or wrong.|One-sided loyalty
+penchant|happy|books|More books!|A strong liking
+penury|sad|coin|Nothing left/for food.|Extreme poverty
+prevaricate|unsure|cookie|Who ate it?/Let's talk later.|Dodges the truth
+recluse|calm|house|I live/alone.|Avoids company
+resolution|plain|person-climbing|I won't quit.|Firm determination
+stolid|plain|trophy|Oh. I won.|Shows little emotion
+solicitous|unsure|thermometer|Are you/feeling better?|Concern for someone
+tirade|angry|megaphone|And another/thing!|A long angry rant
+zealot|shout|megaphone|Our cause/above all!|Extreme devotion
+[easy example]
+controversy|newspaper|Schools divided|A public dispute|red
+highlight|pencil|Mark this line|Draw attention to it|green
+detect|magnifying-glass-tilted-left|A tiny crack|Found on inspection|blue
+tape|videocassette|Recorded film|A strip on two reels|blue
+[gre example]
+laud|clapping-hands|Excellent work!|Praise in public|green
+diatribe|newspaper|A bitter column|A long written attack|red
+reverent|person-bowing|A quiet bow|Showing deep respect|blue
+recondite|books|Advanced theory|Hard to understand|blue
+dormant|mountain|Sleeping volcano|May erupt again|blue
+equanimity|person-in-lotus-position|Good news or bad|A steady state of mind|green
+[easy change]
+modify|memo|pencil|Draft|Small edits
+[gre change]
+incorporate|microphone|mobile-phone|Add a mic|Built in
+[gre conversation]
+implicit|plain|happy|handshake|No need to/ask.|We both/understand.
+placate|angry|offer|wilted-flower|You forgot!|I'm sorry./Forgive me?
+grandiloquent|shout|unsure|hot-beverage|A sublime/elixir!|You mean/tea?
+guileless|ask|happy|wrapped-gift|Any tricks?|No! Just/a gift.
+refractory|stop|angry|school|Sit down!|You can't/make me!
+vituperative|angry|sad|speech-balloon|You useless/fool!|Such cruel/words!
+[easy comparison]
+significant|chart-decreasing|hospital|Cases down|Beds free|A drop that matters
+intrinsic|gem-stone|money-bag|Beauty|Price|Beauty is in the gem
+data|clipboard|bar-chart|12, 15, 21|Graph|Numbers tell a story
+[gre comparison]
+arduous|person-climbing|mountain|Six hours|Still uphill|A strenuous climb
+negate|plus|minus|Gain $5|Lose $5|The effects cancel out
+inherent|honey-pot|candy|Honey|Sweetness|Sweet by nature
+phlegmatic|alarm-clock|relieved-face|Panic nearby|Still calm|Slow to react
+dissemble|smiling-face|angry-face|Outwardly|Inside|Hiding true feelings
+[gre counter]
+imperturbable|calm|cloud-with-lightning-and-rain|I'm fine.|Calm even in chaos
+[gre reaction]
+enervate|happy|sad|sun|Full of/energy|Too hot/to move
+alleviate|sad|happy|adhesive-bandage|It hurts!|Much/less pain
+inadvertently|happy|shock|beverage-box|My juice!|Oops! I/spilled it.
+[easy reaction]
+although|sad|happy|trophy|I was ill|I played/and won
+nonetheless|sad|happy|bicycle|A flat/tyre|Still got/there
+[easy steps]
+eliminate|memo|cross-mark|check-mark-button|Error|Remove|Correct|Get rid of the error
+finally|luggage|train|house|Pack|Travel|Home|The last step
+integral|wheel|bicycle|person-biking|Wheels|Bike|Ride|It cannot work without them

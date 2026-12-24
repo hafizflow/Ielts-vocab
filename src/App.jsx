@@ -1,13 +1,44 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
 import { MotionConfig } from 'motion/react';
-import { DECKS } from './lib/decks.js';
+import { DECKS, loadDeck } from './lib/decks.js';
 import { reducedMotion, useHash, useMedia } from './lib/hooks.js';
 import { loadDays, loadPrefs, loadProgress, saveDays, savePrefs, saveProgress } from './lib/storage.js';
 import { dayStamp } from './lib/words.js';
-import DeckView from './components/DeckView.jsx';
 import Home from './components/Home.jsx';
-import { Toast } from './components/ui.jsx';
+import { Icon, Toast } from './components/ui.jsx';
+
+/* A deck's screen and words, kept once loaded so that opening it again is instant. */
+const opened = {};
+const openDeck = (id) => Promise.all([import('./components/DeckView.jsx'), loadDeck(id)])
+  .then(([{ default: View }, deck]) => { opened[id] = { View, deck }; });
+
+/* Once the home page is idle, fetch the decks so the first click does not wait for them. */
+function prefetchDecks() {
+  if (navigator.connection?.saveData) return;
+  const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 1500)); // Safari has no idle callback
+  idle(() => Object.keys(DECKS).forEach((id) => openDeck(id).catch(() => {})));
+}
+
+function DeckScreen({ id, ...props }) {
+  const [, setLoads] = useState(0);
+  const [failed, setFailed] = useState(false);
+  const ready = opened[id];
+  useEffect(() => {
+    if (ready || failed) return undefined;
+    let gone = false;
+    openDeck(id).then(() => { if (!gone) setLoads((n) => n + 1); }, () => { if (!gone) setFailed(true); });
+    return () => { gone = true; };
+  }, [id, ready, failed]);
+  if (ready) return <ready.View deck={ready.deck} {...props} />;
+  return (
+    <header className={`hero in-deck${/^(cards|quiz)$/.test(loadPrefs().mode) ? ' small' : ''}`}>
+      <h1>{DECKS[id].title}</h1>
+      {failed && <div className="empty" role="alert"><p>The words did not load. Check your connection.</p>
+        <button className="pill" onClick={() => setFailed(false)}><Icon name="rotate-ccw" />Try again</button></div>}
+    </header>
+  );
+}
 
 export default function App() {
   const hash = useHash(); // #easy and #gre open a deck, anything else is home
@@ -24,6 +55,13 @@ export default function App() {
 
   useEffect(() => { if (progress !== saved) saveProgress(progress); }, [progress, saved]);
   useEffect(() => { if (days !== savedDays) saveDays(days); }, [days, savedDays]);
+  const home = !deck; // on a deck page this would compete with the deck being opened
+  useEffect(() => {
+    if (!home) return undefined;
+    if (document.readyState === 'complete') { prefetchDecks(); return undefined; }
+    window.addEventListener('load', prefetchDecks, { once: true });
+    return () => window.removeEventListener('load', prefetchDecks);
+  }, [home]);
   useLayoutEffect(() => {
     if (theme === 'light' || theme === 'dark') document.documentElement.setAttribute('data-theme', theme);
   }, [theme]);
@@ -81,7 +119,7 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       {deck
-        ? <DeckView key={deck.id} deck={deck} setStatus={setStatus} toast={showToast} {...shared} />
+        ? <DeckScreen key={deck.id} id={deck.id} setStatus={setStatus} toast={showToast} {...shared} />
         : <Home {...shared} />}
       <Toast toast={toast} onClose={hideToast} />
     </MotionConfig>

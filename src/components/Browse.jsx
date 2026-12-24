@@ -11,9 +11,12 @@ import { Cover, Empty, Icon } from './ui.jsx';
 const CHUNK = 60; // cards added at a time while scrolling
 
 /* Varied but fixed per word, so the grid looks the same on every visit. */
+// Keep the original thumbnail for cards whose dialogue needs a larger canvas.
+const doodles = { abscond: 'sprinting.svg', oscillate: 'swinging.svg' };
+const thumbnail = (word) => word.art?.startsWith('scenes/') ? doodles[word.w] : word.art;
 const coverHeight = (w) => { // for a cover 3 wide
   const vary = (w.w.length * 7 + w.i) % 8;
-  return w.art ? 2.6 + vary / 20 : 1.7 + vary / 10; // pictures need a taller cover
+  return thumbnail(w) ? 2.6 + vary / 20 : 1.7 + vary / 10; // pictures need a taller cover
 };
 const cardHeight = (w) => coverHeight(w) + 0.85; // plus the text and the gap below, about 100px on a 355px wide card
 
@@ -32,7 +35,7 @@ function Tile({ word, status, column, terms, onOpen }) {
     <motion.article {...(terms ? appear : reveal(column))}>
       <button className="tile" data-s={status} data-i={word.i} onClick={(e) => onOpen(e.currentTarget)}>
         <Cover seed={word.i * 5 + Math.floor(word.i / 8)} style={{ aspectRatio: terms ? '3 / 2.1' : `3 / ${coverHeight(word).toFixed(2)}` }}>
-          <Art file={word.art} fallback={word.ic && <Icon name={word.ic} />} />
+          <Art file={thumbnail(word)} fallback={word.ic && <Icon name={word.ic} />} />
           <span className="pbn">{word.bn.split(';')[0]}</span>
           <span className="ppos">{posLabel(word.p)}</span>
         </Cover>

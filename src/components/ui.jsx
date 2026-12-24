@@ -68,11 +68,6 @@ export function Empty({ children, onReset }) {
 
 export const SavedNote = () => <p className="foot">your progress is saved in this browser</p>;
 
-/* Noto's CC BY licence requires this credit to stay visible. */
-export const ArtCredit = () => (
-  <p className="credit">Animations: <a href="https://googlefonts.github.io/noto-emoji-animation/">Noto Animated Emoji</a> by Google, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Characters: <a href="https://opendoodles.com/">Open Doodles</a> by Pablo Stanley.</p>
-);
-
 export function Toast({ toast, onClose }) {
   return (
     <div className={`toast${toast?.show ? ' show' : ''}`} id="toast" role="status" aria-live="polite">

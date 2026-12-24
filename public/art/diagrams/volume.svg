@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <path d="M18 12H110L100 27V106Q100 116 90 116H38Q28 116 28 106V27Z" fill="#def2fa" stroke="#527790" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M31 54H97V106Q97 113 90 113H38Q31 113 31 106Z" fill="#39bfff"/>
+  <path d="M31 32H45M31 54H51M31 76H45M31 98H51" stroke="#214c68" stroke-width="4" stroke-linecap="round"/>
+  <text x="56" y="61" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#17364c">1 L</text>
+</svg>
