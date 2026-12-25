@@ -8,11 +8,13 @@ npm run dev      # local development
 npm run build    # production files in dist/
 npm run preview  # serve the built files locally
 npm test         # check the word search
+npm run deploy   # build and publish to Cloudflare (run `npx cf auth login` once first)
 ```
 
 - `src/data/` holds the word lists, one word per line.
 - `src/lib/decks.js` defines the lists shown on the home page. To add one, add its JSON file and an entry there, plus its title in `index.html` and its files in `vite.config.js`, which make deck links open faster. `npm test` checks the count, samples and title.
 - `src/lib/art.js` pairs words with the pictures in `public/art/`. Only add a word when the picture clearly shows its meaning. Animations are [Noto Animated Emoji](https://googlefonts.github.io/noto-emoji-animation/) by Google (CC BY 4.0, credit required); characters are [Open Doodles](https://opendoodles.com/) by Pablo Stanley (CC0).
+- `public/_headers` sets how long browsers keep files. Pictures in `public/art/` are kept for a day, then refreshed in the background, so a replaced picture can take a visit to appear.
 - `src/fonts/` holds the web fonts (Google Fonts, SIL Open Font License), limited to Latin and Bangla characters.
 - `src/styles.css` holds the look, and `src/lib/motion.js` the shared animation settings.
 - `src/components/` holds the screens. Progress is stored in the browser's local storage.

@@ -1,0 +1,10 @@
+# Names in /assets/ change with their content, so browsers can keep them for good.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Names in /art/ stay the same when a picture changes.
+/art/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=2592000
+
+/icons.svg
+  Cache-Control: public, max-age=86400, stale-while-revalidate=2592000

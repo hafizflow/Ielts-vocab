@@ -302,6 +302,8 @@ mark {
 .paper > .ic { margin-bottom: 4px; font-size: 30px; stroke-width: 1.75 }
 .art { display: block; flex: none; width: 112px; height: 112px }
 .art.wide { width: 150px; object-fit: contain }
+/* Shown on a picture's own box while its file loads. The box is always on cream paper, so one set of colours suits both themes. */
+.art.shimmer { border-radius: 16px; background: linear-gradient(100deg, #0000000d 35%, #ffffffb3 50%, #0000000d 65%) 100% 0 / 300% 100% }
 .pbn { font: 600 21px/1.35 var(--bangla); overflow-wrap: anywhere }
 .ppos { color: var(--paper-muted); font: 400 12px/1.5 var(--code) }
 
@@ -511,6 +513,7 @@ kbd { padding: 2px 6px; border: 1px solid var(--line); border-radius: 6px; backg
 @keyframes backIn { from { opacity: 0; transform: translateX(-60px) rotate(-4deg) } }
 @keyframes flipIn { from { opacity: .3; transform: perspective(1200px) rotateY(-80deg) } }
 @keyframes spread { from { clip-path: circle(0 at var(--spread-at)) } to { clip-path: circle(var(--spread-to) at var(--spread-at)) } }
+@keyframes shimmer { to { background-position: 0 0 } }
 @keyframes shake { 20%, 60% { transform: translateX(-6px) } 40%, 80% { transform: translateX(6px) } }
 
 /* Theme change: the old page stays put while the new one spreads over it. */
@@ -519,6 +522,7 @@ kbd { padding: 2px 6px; border: 1px solid var(--line); border-radius: 6px; backg
 ::view-transition-new(root) { animation: spread .6s ease-in-out both; mix-blend-mode: normal }
 
 @media (prefers-reduced-motion: no-preference) {
+  .art.shimmer { animation: shimmer 1.4s linear infinite }
   .qcard, .card.deal { animation: rise .5s var(--ease) both }
   .card.back { animation: backIn .35s var(--ease) }
   .card.flip { animation: flipIn .4s var(--ease) }

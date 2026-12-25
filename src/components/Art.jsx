@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { reducedMotion } from '../lib/hooks.js';
 
 const DIR = `${import.meta.env.BASE_URL}art/`;
@@ -9,6 +9,7 @@ const REST_LATER = /^(butterfly|chart-down|chart-up|cursing-face|glowing-star|li
 /* Loads when it nears the screen, plays twice when it comes into view, then rests. Pointing at it plays it again. */
 function Animation({ file, onFail }) {
   const box = useRef(null);
+  const [loading, setLoading] = useState(true);
   useEffect(() => {
     const el = box.current;
     const still = reducedMotion();
@@ -25,7 +26,7 @@ function Animation({ file, onFail }) {
         if (gone) return;
         anim = lottie.loadAnimation({ container: el, path: DIR + file, loop: 1, autoplay: false });
         anim.addEventListener('data_failed', onFail);
-        anim.addEventListener('DOMLoaded', () => { rest(); if (seen) play(); });
+        anim.addEventListener('DOMLoaded', () => { setLoading(false); rest(); if (seen) play(); });
         anim.addEventListener('complete', rest);
       } catch { if (!gone) onFail(); }
     }, { rootMargin: '300px' });
@@ -46,17 +47,35 @@ function Animation({ file, onFail }) {
       anim?.destroy();
     };
   }, [file, onFail]);
-  return <span ref={box} className="art" aria-hidden="true" />;
+  return <span ref={box} className={loading ? 'art shimmer' : 'art'} aria-hidden="true" />;
 }
 
-/* The word's picture, or `fallback` when it has none or the file does not load. */
-export default function Art({ file, fallback = null }) {
-  const [failed, setFailed] = useState(null);
+/* Shimmers until the file arrives. One the browser already holds is complete before the first paint, so it never flashes. */
+function Picture({ file, className, onFail }) {
+  const img = useRef(null);
+  const [loading, setLoading] = useState(true);
+  useLayoutEffect(() => { if (img.current.complete) setLoading(false); }, []);
+  return <img ref={img} className={loading ? `${className} shimmer` : className} src={DIR + file} alt="" loading="lazy" decoding="async" draggable="false"
+    onLoad={() => setLoading(false)} onError={onFail} />;
+}
+
+function kind(file) {
+  if (file.endsWith('.webp')) return 'art scene storyset';
+  if (file.startsWith('scenes/')) return 'art scene';
+  return file.includes('/') ? 'art' : 'art wide';
+}
+
+function LoadedArt({ file, fallback }) {
+  const [failed, setFailed] = useState(false);
   const [fail] = useState(() => () => setFailed(true));
-  if (!file || failed) return fallback;
-  if (file.endsWith('.webp')) return <img className="art scene storyset" src={DIR + file} alt="" loading="lazy" decoding="async" draggable="false" onError={fail} />;
-  if (file.endsWith('.svg')) return <img className={file.startsWith('scenes/') ? 'art scene' : file.includes('/') ? 'art' : 'art wide'} src={DIR + file} alt="" loading="lazy" draggable="false" onError={fail} />;
-  return <Animation file={file} onFail={fail} />;
+  if (failed) return fallback;
+  if (file.endsWith('.json')) return <Animation file={file} onFail={fail} />;
+  return <Picture file={file} className={kind(file)} onFail={fail} />;
+}
+
+/* The word's picture, or `fallback` when it has none or the file does not load. Keyed, so each file starts its own loading state. */
+export default function Art({ file, fallback = null }) {
+  return file ? <LoadedArt key={file} file={file} fallback={fallback} /> : fallback;
 }
 
 export function StorysetCredit({ file }) {
