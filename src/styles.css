@@ -492,9 +492,10 @@ kbd { padding: 2px 6px; border: 1px solid var(--line); border-radius: 6px; backg
   display: flex;
   align-items: center;
   gap: 10px;
+  width: max-content; /* left: 50% would otherwise cap it at half the screen */
   max-width: calc(100% - 32px);
   padding: 8px 8px 8px 16px;
-  border-radius: 999px;
+  border-radius: 24px; /* a pill on one line, a tidy card if long text wraps */
   background: var(--fg);
   color: var(--bg);
   box-shadow: 0 10px 30px #0000004d;
@@ -505,8 +506,8 @@ kbd { padding: 2px 6px; border: 1px solid var(--line); border-radius: 6px; backg
   transition: opacity .2s, transform .3s var(--ease), visibility .2s;
 }
 .toast.show { opacity: 1; visibility: visible; transform: translate(-50%, 0) }
-.toast > span { padding: 5px 8px 5px 0 }
-.toast button { padding: 5px 14px; border-radius: 999px; background: color-mix(in srgb, var(--bg) 16%, transparent); font-weight: 500 }
+.toast > span { min-width: 0; padding: 5px 8px 5px 0; line-height: 1.4; overflow-wrap: anywhere; text-wrap: balance }
+.toast button { flex: none; padding: 5px 14px; border-radius: 999px; background: color-mix(in srgb, var(--bg) 16%, transparent); font-weight: 500 }
 
 /* ---------- motion ---------- */
 @keyframes rise { from { opacity: 0; transform: translateY(24px); filter: blur(8px) } }
@@ -581,6 +582,10 @@ kbd { padding: 2px 6px; border: 1px solid var(--line); border-radius: 6px; backg
   .qprompt { font-size: 20px }
   .qprompt.big { font-size: 32px }
   .explain .row .btn, .setup .row .btn { flex: 1 1 auto }
+
+  .toast { gap: 8px; max-width: calc(100% - 24px); padding: 6px 6px 6px 14px; font-size: 13px }
+  .toast > span { padding-right: 4px }
+  .toast button { padding: 7px 14px }
 }
 
 /* very narrow phones: only the open tab keeps its label */
